@@ -11,8 +11,11 @@ A single responsive page: a frosted-glass card over an evening photo of Regensbu
 ├── index.html      # The whole page
 ├── css/style.css   # All styles (colors are CSS variables at the top)
 ├── img/
-│   ├── bg.jpg        # Background photo (Stone Bridge, Regensburg)
-│   └── messbaum.jpg  # Profile photo (also favicon / social preview)
+│   ├── bg.webp              # Background photo (Stone Bridge, Regensburg)
+│   ├── messbaum.jpg         # Profile photo
+│   ├── og.jpg               # 1200x630 link-preview image (LinkedIn, Slack, ...)
+│   ├── favicon.png          # Browser tab icon
+│   └── apple-touch-icon.png # iOS home-screen icon
 ├── CNAME           # Custom domain for GitHub Pages (www.essbaumer.me)
 └── LICENSE         # MIT
 ```
@@ -37,7 +40,7 @@ All content lives in [`index.html`](index.html):
 | Name, role, focus area     | `<h1>`, `.role`, `.focus`             |
 | Degree and location        | `<ul class="meta">`                   |
 | Email / LinkedIn / GitHub  | `<nav class="links">`                 |
-| Page title & link preview  | `<title>` and `og:*` meta tags        |
+| Page title & link preview  | `<title>`, `og:*` meta tags, JSON-LD  |
 | Accent color, glass look   | `:root` variables in `css/style.css`  |
 
 ## Deployment
