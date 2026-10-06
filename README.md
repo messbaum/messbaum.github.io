@@ -1,13 +1,51 @@
-# Material-Design-Business-Card
+# messbaum.github.io
 
-This is a fully Responsive HTML5 business card.
+Personal business card website of Michael Essbaumer, live at **[www.essbaumer.me](https://www.essbaumer.me)**.
 
-It was created using Materialize.css as a framework.
+A single responsive page: a frosted-glass card over an evening photo of Regensburg's Stone Bridge, with name, role, background and contact links. Hosted on GitHub Pages.
 
-# Credits
+## Project structure
 
-<a href="https://www.behance.net/gallery/24376491/Material-Design-Business-Card?" target="_blank"> PSD Idea </a>
+```
+.
+├── index.html      # The whole page
+├── css/style.css   # All styles (colors are CSS variables at the top)
+├── img/
+│   ├── bg.jpg        # Background photo (Stone Bridge, Regensburg)
+│   └── messbaum.jpg  # Profile photo (also favicon / social preview)
+├── CNAME           # Custom domain for GitHub Pages (www.essbaumer.me)
+└── LICENSE         # MIT
+```
 
-<a href="http://tinktank.in/free-flat-social-icons/" target="_blank"> Social Icons </a>
+No frameworks, no JavaScript, no external requests: icons are inline SVG and text uses the system font.
 
-<a href="https://www.pexels.com/photo/aerial-photography-of-pine-trees-on-the-mountain-9754/" target="_blank"> Photo by Creative Vix from Pexels </a>
+## Running locally
+
+Open `index.html` in a browser, or serve the folder:
+
+```sh
+python3 -m http.server 8000
+# then open http://localhost:8000
+```
+
+## Editing the card
+
+All content lives in [`index.html`](index.html):
+
+| What                       | Where                                 |
+| -------------------------- | ------------------------------------- |
+| Name, role, focus area     | `<h1>`, `.role`, `.focus`             |
+| Degree and location        | `<ul class="meta">`                   |
+| Email / LinkedIn / GitHub  | `<nav class="links">`                 |
+| Page title & link preview  | `<title>` and `og:*` meta tags        |
+| Accent color, glass look   | `:root` variables in `css/style.css`  |
+
+## Deployment
+
+Pushing to `main` publishes the site via GitHub Pages. The `CNAME` file maps it to `www.essbaumer.me`, so the domain's DNS must keep pointing to GitHub Pages.
+
+## Credits
+
+Originally based on the Material-Design-Business-Card template by Kostas Agorastidis (MIT, see [LICENSE](LICENSE)).
+
+Background photo: Michael Essbaumer.
