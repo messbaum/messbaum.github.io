@@ -2,7 +2,7 @@
 
 Personal business card website of Michael Essbaumer, live at **[www.essbaumer.me](https://www.essbaumer.me)**.
 
-A single responsive page: a frosted-glass card over an evening photo of Regensburg's Stone Bridge, with name, role, background and contact links. Hosted on GitHub Pages.
+A single responsive page: a frosted-glass card with a portrait header over an evening photo of Regensburg's Stone Bridge, with name, role, background and contact links. Hosted on GitHub Pages.
 
 ## Project structure
 
@@ -12,7 +12,7 @@ A single responsive page: a frosted-glass card over an evening photo of Regensbu
 ├── css/style.css   # All styles (colors are CSS variables at the top)
 ├── img/
 │   ├── bg.webp              # Background photo (Stone Bridge, Regensburg)
-│   ├── messbaum.jpg         # Profile photo
+│   ├── messbaum.jpg         # Portrait shown at the top of the card
 │   ├── og.jpg               # 1200x630 link-preview image (LinkedIn, Slack, ...)
 │   ├── favicon.png          # Browser tab icon
 │   └── apple-touch-icon.png # iOS home-screen icon

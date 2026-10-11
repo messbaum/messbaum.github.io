@@ -44,8 +44,9 @@ body::before {
 }
 
 .card {
-  width: min(100%, 440px);
-  padding: 40px clamp(20px, 6vw, 32px) 32px;
+  width: min(100%, 400px);
+  padding: 0;
+  overflow: hidden;
   text-align: center;
   background: var(--glass);
   border: 1px solid var(--glass-border);
@@ -56,15 +57,22 @@ body::before {
   animation: rise 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
 
-.avatar {
+.portrait {
   display: block;
-  width: 132px;
-  height: 132px;
-  margin: 0 auto 24px;
-  border-radius: 50%;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
-  padding: 4px;
-  background: linear-gradient(135deg, var(--accent), rgba(255, 255, 255, 0.2));
+  object-position: 50% 30%;
+  /* fade the photo into the glass below */
+  -webkit-mask-image: linear-gradient(180deg, #000 70%, transparent);
+  mask-image: linear-gradient(180deg, #000 70%, transparent);
+}
+
+.body {
+  margin-top: -44px;
+  padding: 0 clamp(16px, 5vw, 28px) 32px;
+  position: relative;
 }
 
 h1 {
@@ -126,7 +134,7 @@ svg {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 10px;
+  gap: 8px;
   margin-top: 28px;
 }
 
@@ -134,7 +142,7 @@ svg {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 10px 16px;
+  padding: 10px 14px;
   border-radius: 999px;
   border: 1px solid var(--glass-border);
   background: var(--chip);
