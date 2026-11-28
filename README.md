@@ -1,6 +1,6 @@
 # messbaum.github.io
 
-Personal business card website of Michael Essbaumer, live at **[www.essbaumer.me](https://www.essbaumer.me)**.
+Personal business card website of Michael Essbaumer, live at **[www.essbaumer.eu](https://www.essbaumer.eu)**.
 
 A single responsive page: a frosted-glass card with a portrait header over an evening photo of Regensburg's Stone Bridge, with name, role, background and contact links. Hosted on GitHub Pages.
 
@@ -16,7 +16,7 @@ A single responsive page: a frosted-glass card with a portrait header over an ev
 │   ├── og.jpg               # 1200x630 link-preview image (LinkedIn, Slack, ...)
 │   ├── favicon.png          # Browser tab icon
 │   └── apple-touch-icon.png # iOS home-screen icon
-├── CNAME           # Custom domain for GitHub Pages (www.essbaumer.me)
+├── CNAME           # Custom domain for GitHub Pages (www.essbaumer.eu)
 └── LICENSE         # MIT
 ```
 
@@ -45,7 +45,7 @@ All content lives in [`index.html`](index.html):
 
 ## Deployment
 
-Pushing to `main` publishes the site via GitHub Pages. The `CNAME` file maps it to `www.essbaumer.me`, so the domain's DNS must keep pointing to GitHub Pages.
+Pushing to `main` publishes the site via GitHub Pages. The `CNAME` file maps it to `www.essbaumer.eu`, so the domain's DNS must keep pointing to GitHub Pages.
 
 ## Credits
 
